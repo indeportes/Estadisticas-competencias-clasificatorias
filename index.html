@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cundinamarca · Fundamentales 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--b:#0B3C8C;--bd:#051433;--y:#FFC72C;--r:#E4262C;--t:#EEF3FF;--m:#9fb3d9;--c:#0c2252;--o:#FFC72C;--p:#d5dbea;--br:#d1843a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--t);font:15px/1.4 Outfit,system-ui,sans-serif;background:radial-gradient(1100px 600px at 0 -10%,#14479f,transparent 60%),radial-gradient(900px 500px at 100% 0,#7a1424,transparent 55%),var(--bd);min-height:100vh}
+.flag{height:10px;background:linear-gradient(90deg,var(--b) 33%,var(--y) 33% 66%,var(--r) 66%)}
+header{padding:28px 24px 8px;text-align:center}
+h1{margin:0;font:400 clamp(38px,8vw,92px)/1 'Bowlby One',Impact,sans-serif;letter-spacing:1px;background:linear-gradient(100deg,#5b9bff,#FFC72C 35%,#fff 50%,#FFC72C 65%,#ff4d52);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite;filter:drop-shadow(0 4px 18px rgba(255,199,44,.35))}
+@keyframes sh{to{background-position:-250% 0}}
+.logos{display:flex;justify-content:center;align-items:center;gap:clamp(24px,6vw,80px);flex-wrap:wrap;margin-bottom:18px}
+.logos img{height:clamp(90px,14vw,140px);max-width:min(80%,360px);object-fit:contain;filter:drop-shadow(0 0 14px rgba(255,255,255,.25));transition:.25s}
+.logos img:hover{transform:scale(1.07);filter:drop-shadow(0 0 22px rgba(255,199,44,.9))}
+header p{margin:8px 0 0;color:var(--m);font-size:17px}
+.st{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:99px;font-size:13px;background:#0b2a66;border:1px solid #2b57b3}
+.st b{color:var(--y)}.st button{margin-left:8px}
+main{max-width:1400px;margin:auto;padding:12px 18px 60px}
+button,select,input{font:inherit;color:var(--t)}
+button{cursor:pointer;background:#0d2c6b;border:1px solid #2b57b3;border-radius:99px;padding:6px 14px;transition:.2s}
+button:hover,button.on{background:var(--y);color:#10204a;border-color:var(--y);box-shadow:0 0 18px rgba(255,199,44,.7)}
+button:focus-visible,select:focus-visible,input:focus-visible,[data-a]:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;margin:10px 0;border-radius:16px;background:rgba(5,20,51,.92);backdrop-filter:blur(8px);border:1px solid #1d3f8c}
+select,input{background:#0c2252;border:1px solid #2b57b3;border-radius:10px;padding:8px 10px;transition:.2s}
+select:hover,input:hover{box-shadow:0 0 14px rgba(94,155,255,.7)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px;min-height:30px}
+.chip{background:var(--r);border-radius:99px;padding:3px 12px;font-size:13px;cursor:pointer}
+.chip:hover{box-shadow:0 0 14px var(--r)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.card{position:relative;overflow:hidden;min-height:128px;padding:16px;border-radius:18px;cursor:pointer;border:1px solid #2b57b3;background:linear-gradient(135deg,rgba(11,60,140,.92),rgba(5,20,51,.85)),var(--img,none) center/cover;transition:.25s}
+.card::before{content:var(--e);position:absolute;right:-8px;bottom:-22px;font-size:104px;opacity:.28;transition:.3s;filter:saturate(1.4)}
+.card:hover,.card.on{transform:translateY(-4px) scale(1.02);border-color:var(--y);box-shadow:0 0 28px rgba(255,199,44,.65)}
+.card:hover::before{opacity:.55;transform:rotate(-8deg) scale(1.1)}
+.card.on{background:linear-gradient(135deg,rgba(228,38,44,.85),rgba(11,60,140,.85)),var(--img,none) center/cover}
+.card small{color:var(--m);display:block}.card b{display:block;overflow-wrap:anywhere;font:400 38px/1.1 'Bowlby One',sans-serif;color:var(--y)}
+.card span{position:relative;font-size:13px}.card>*{position:relative}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px;margin-top:18px}
+.pan{background:rgba(12,34,82,.75);border:1px solid #1d3f8c;border-radius:18px;padding:16px;transition:.25s}
+.pan:hover{box-shadow:0 0 24px rgba(75,130,255,.35)}
+.pan h2{margin:0 0 10px;font:400 20px 'Bowlby One',sans-serif;color:var(--y)}
+.scr{max-height:400px;overflow:auto}
+.row{display:grid;grid-template-columns:150px 1fr 70px;gap:8px;align-items:center;padding:5px 6px;border-radius:10px;cursor:pointer;transition:.2s}
+.row:hover,.row.on{background:rgba(255,199,44,.16);box-shadow:0 0 16px rgba(255,199,44,.5)}
+.row.on{outline:1px solid var(--y)}
+.row em{font-style:normal;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sk{display:flex;height:20px;border-radius:6px;overflow:hidden;background:#0a1d47}
+.sk i{display:block;min-width:0;transition:width .5s}
+.o{background:var(--o)}.p{background:var(--p)}.b{background:var(--br)}
+.n{font-size:13px;color:var(--m);text-align:right}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{position:sticky;top:0;background:#0b2a66;text-align:left;padding:7px}
+td{padding:7px;border-top:1px solid #16346f;vertical-align:top}
+tr[data-a]{cursor:pointer;transition:.15s}
+tr[data-a]:hover td,tr.on td{background:rgba(255,199,44,.15)}
+tr.on td{box-shadow:inset 0 0 0 1px var(--y)}
+.lk{cursor:pointer;border-bottom:1px dotted var(--y)}.lk:hover{color:var(--y);text-shadow:0 0 10px var(--y)}
+.bad{color:#ff7b80;font-weight:600}.ok{color:#7be0a0}
+.tag{display:inline-block;background:#6b1220;border-radius:6px;padding:1px 7px;margin:1px;font-size:12px}
+.seg{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0}dt{color:var(--m)}dd{margin:0}
+@media(max-width:600px){.row{grid-template-columns:100px 1fr 54px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="flag"></div>
+<header><div class="logos"><img data-n="alto-rendimiento" alt="Alto Rendimiento" src="Logos/alto-rendimiento.png" onerror="nx(this)"><img data-n="observatorio" alt="Observatorio" src="Logos/observatorio.png" onerror="nx(this)"></div><h1>CUNDINAMARCA</h1><p>Resultados de las Competencias Fundamentales 2026</p>
+<div class="st" id="st"></div></header>
+<main>
+<div class="bar" id="bar"><div id="sel" style="display:contents"></div>
+<input id="q" placeholder="Buscar prueba, deporte o evento…" aria-label="Buscar"></div>
+<div class="chips" id="chips"></div>
+<div class="cards" id="cards"></div>
+<div class="grid">
+<section class="pan"><h2>Medallero por departamento</h2><div class="scr" id="dep"></div></section>
+<section class="pan"><h2>Medallas por…</h2><div class="seg" id="gb"></div><div class="scr" id="grp"></div></section>
+<section class="pan"><h2>Detalle de la prueba</h2><div id="det"></div></section>
+<section class="pan"><h2>¿Dónde faltan datos?</h2><div class="scr" id="gap"></div></section>
+</div>
+<section class="pan" style="margin-top:16px"><h2>Pruebas, podios y medallas</h2><div class="scr" style="max-height:560px" id="tbl"></div></section>
+</main>
+<script>
+const EX=['png','jpg','jpeg','webp','svg'];
+function nx(i){const n=i.dataset.n,c=+(i.dataset.i||0)+1;if(c>=EX.length){i.style.display='none';return}i.dataset.i=c;i.src='Logos/'+n+'.'+EX[c]}
+const ID='1DaFFGIHJrV6Eog1uTNs3w5dyz7vC6J706HVCNhB8P9A';
+/* Para usar fotos reales en las tarjetas: IMG={oro:'https://…jpg', cund:'…', …} */
+const IMG={};
+const K={BY:'Boyacá',BG:'Bogotá',CU:'Cundinamarca',AN:'Antioquia',VA:'Valle',RI:'Risaralda',SA:'Santander',AT:'Atlántico',NS:'Norte de Santander',CO:'Córdoba',CA:'Caldas',BO:'Bolívar'};
+const SP=[['Gimnasia rítmica','Nacional de Gimnasia Rítmica Juvenil y Señor','Tunja · 3–5 sep'],['Gimnasia trampolín','Nacional de Trampolín','Medellín · 14–16 abr'],['Gimnasia artística','Nacional de Gimnasia Artística','Medellín · 6–10 may'],['Skateboarding','Nacional Skateboarding (clasificatorio a Juegos Nacionales)','Bogotá · 25–27 sep'],['Esquí náutico','LXV Campeonato Nacional de Esquí Náutico','Club Los Lagartos · 26–27 sep'],['Wakeboard','Campeonato Nacional de Wakeboard',''],['Arquería','Nacional Interliga de Arquería','Medellín · 8–12 oct']];
+/* Respaldo (primeras pruebas visibles): deporte|rama|prueba|oro|plata|bronce|Cund.participó|hay marca */
+const RAW=`0|F|Aro|BY|CU|BY|1|1
+0|F|Balón|BY|CU|CU|1|1
+0|F|Mazas|BY|CU|CU|1|1
+0|F|Cinta|BY|BY|BG|1|1
+0|F|All around|BY|CU|CU|1|1
+0|F|Conjunto 5 balones|BY|BG|AN|0|1
+0|F|Conjunto 3 aros/2 mazas|BY|BG|AN|0|1
+0|F|Máximo acumulador (indiv.+conjunto)||||0|0
+1|M|Individual masculino|BG|VA|VA|0|1
+1|F|Individual femenino|VA|BG||0|1
+1|M|Sincronizado masculino|BG|AN||0|1
+1|F|Sincronizado femenino|VA|||0|1
+1|X|Sincronizado mixto|VA|||0|1
+2|F|All around|AN|BG|RI|0|1
+2|F|Salto|AN|AT|BG|0|1
+2|F|Barras asimétricas|AN|BG|BY|0|1
+2|F|Viga de equilibrio|BG|BG|RI|0|1
+2|F|Suelo|AN|AT|BG|0|1
+2|F|Equipos|AN|BG|BY|0|1
+2|M|All around|AN|NS|AN|0|1
+2|M|Suelo|NS|NS|AN|0|1
+2|M|Arzones|NS|AN|AN|0|1
+2|M|Anillas|NS|NS|AN|0|1
+2|M|Salto|AN|VA|AN|0|1
+2|M|Paralelas|AN|NS|NS|0|1
+2|M|Barra fija|NS|AN|NS|0|1
+2|M|Equipos|AN|NS||0|1
+3|M|Park|AN|BG|AN|1|1
+3|M|Street|BG|RI|AN|1|1
+3|F|Street|AN|AN|BG|1|1
+3|F|Park|BG|AN|CU|1|1
+4|F|Women slalom|AN|BG|CU|1|1
+4|F|Women tricks|BG|AN|CU|1|1
+4|F|Women jump|AN|BG|CU|1|1
+4|F|Women overall|BG|AN|CU|1|1
+4|M|Men slalom|BG|BG|SA|0|1
+4|M|Men tricks|SA|BG|BG|0|1
+4|M|Men overall|SA|BG|VA|0|1
+4|M|Men jump|SA|BG|VA|0|1
+5|M|Men wakeboard||||0|0
+5|F|Women wakeboard||||0|0
+6|M|Recurvo masc. individual distancias largas|AN|SA|BG|0|0
+6|F|Recurvo fem. individual distancias largas|BG|VA|AN|1|0
+6|F|Equipo recurvo femenino|AN|BG|CO|0|0
+6|M|Equipo recurvo masculino|VA|BG|AN|0|0
+6|M|Compuesto masc. individual distancias largas|RI|AN|AN|1|0
+6|F|Compuesto fem. individual distancias largas|RI|BY|AN|1|0
+6|M|Compuesto masculino equipos|AN|VA|RI|1|0
+6|F|Compuesto femenino equipos|RI|AN|VA|0|0
+6|X|Compuesto equipo mixto|RI|AN|CO|1|0
+6|X|Recurvo equipo mixto|BG|VA|AN|1|0
+6|M|Recurvo indiv. masc. distancias cortas|VA|BO|AN|1|0
+6|F|Recurvo indiv. fem. distancias cortas|AN|VA|BG|1|0`;
+const GN={M:'Masculino',F:'Femenino',X:'Mixto'};
+const DISP={BOYACA:'Boyacá',BOGOTA:'Bogotá',ATLANTICO:'Atlántico',CORDOBA:'Córdoba',BOLIVAR:'Bolívar','NOR SANTANDER':'Norte de Santander','NORTE DE SANTANDER':'Norte de Santander'};
+const tc=s=>s.toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase());
+const cl=s=>{s=(s||'').replace(/\s*\n\s*/g,', ').trim();return /^(N\/?A|-)?$/i.test(s)?'':s};
+const dn=s=>{s=cl(s);if(!s)return'';const n=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();return DISP[n]||tc(s)};
+const fallback=()=>RAW.split('\n').map((l,k)=>{const[s,g,p,o,pl,b,c,m]=l.split('|'),S=SP[s];return{k,sp:S[0],ev:S[1],sede:S[2],nd:'',g:GN[g],pr:p,pod:[o,pl,b].map(x=>K[x]||''),pm:['','',''],pa:['','',''],c:c=='1',cat:'',cm:'',om:m=='1'}});
+function csv(t){const R=[];let r=[],f='',q=0;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=0}else f+=c}else if(c=='"')q=1;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);R.push(r);r=[];f=''}else if(c!='\r')f+=c}r.push(f);R.push(r);return R}
+let rows=[],live=false,F,GB='sp';
+const reset=()=>F={sp:'',ev:'',g:'',d:'',m:'',q:'',k:null,gap:false};reset();
+async function load(){
+ stat('Conectando con Google Sheets…');
+ try{
+  const t=await(await fetch('https://docs.google.com/spreadsheets/d/'+ID+'/gviz/tq?tqx=out:csv&_='+Date.now())).text();
+  const R=csv(t),hi=R.findIndex(r=>r.some(c=>/^\s*DEPORTES\s*$/i.test(c)));if(hi<0)throw 0;
+  const H=R[hi].map(h=>h.replace(/\s+/g,' ').trim().toUpperCase()),ix=n=>H.findIndex(h=>h.startsWith(n));
+  const c={sp:ix('DEPORTES'),m:ix('RAMAS MASC'),f:ix('RAMAS FEM'),ev:ix('NOMBRE DEL EVENTO'),sede:ix('SEDE Y FECHA'),nd:ix('NUMERO DE DEPARTAMENTOS'),pr:ix('CUNDINAMARCA PRUEBA'),at:ix('CUNDINAMARCA ATLETAS'),cm:ix('CUNDINAMARCA REGISTRO'),oR:ix('ORO REGIONAL'),oA:ix('ORO ATLETA'),oM:ix('ORO MARCA'),pR:ix('PLATA REGIONAL'),pA:ix('PLATA ATLETA'),pM:ix('PLATA MARCA'),bR:ix('BRONCE REGIONAL'),bA:ix('BRONCE ATLETA'),bM:ix('BRONCE MARCA')};
+  const pi=ix('RIVALES DIRECTOS PRUEBA'),out=[];
+  R.slice(hi+1).forEach(r=>{const sp=cl(r[c.sp]);if(!sp)return;const m=cl(r[c.m]),f=cl(r[c.f]),at=cl(r[c.at]),cm=cl(r[c.cm]);
+   out.push({k:out.length,sp:tc(sp),ev:cl(r[c.ev]),sede:cl(r[c.sede]),nd:cl(r[c.nd]),g:m&&f?'Mixto':m?'Masculino':f?'Femenino':'Sin rama',
+   pr:(r[c.pr]||'').replace(/\s+/g,' ').trim()||cl(r[pi])||'Prueba',pod:[dn(r[c.oR]),dn(r[c.pR]),dn(r[c.bR])],pm:[cl(r[c.oM]),cl(r[c.pM]),cl(r[c.bM])],pa:[cl(r[c.oA]),cl(r[c.pA]),cl(r[c.bA])],c:!!(at||cm),cat:at,cm:cm,om:!!cl(r[c.oM])})});
+  if(!out.length)throw 0;rows=out;live=true;stat();
+ }catch(e){rows=fallback();live=false;stat()}
+ reset();render();
+}
+function stat(m){$('#st').innerHTML=m||(live?'<b>● Datos en vivo</b> · '+rows.length+' pruebas':'<b>● Datos de respaldo</b> · '+rows.length+' pruebas (no se pudo leer la hoja; ábrelo con internet y hoja pública)')+' <button data-a="reload">Actualizar</button>'}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MN=['Oro','Plata','Bronce'],MI=['🥇','🥈','🥉'],MC=['o','p','b'],uniq=a=>[...new Set(a)];
+const evs=l=>l.flatMap(r=>r.pod.map((d,t)=>d?{r,d,t}:null).filter(Boolean));
+const fs=v=>{const w=Math.max(...String(v).split(/\s+/).map(x=>x.length),1);return Math.max(16,Math.min(38,Math.floor(150/(w*.8))))};
+const emo=s=>{s=(s||'').toLowerCase();return s.includes('rítm')?'🎀':s.includes('tramp')?'🤸':s.includes('artís')?'🤸‍♀️':s.includes('skate')?'🛹':s.includes('esquí')?'🎿':s.includes('wake')?'🏄':s.includes('arq')?'🏹':'🏅'};
+function gaps(r){const g=[],n=r.pod.filter(Boolean).length;if(!n)g.push('sin resultados');else if(n<3)g.push('podio incompleto');
+ if(!r.om)g.push('sin marcas');if(!r.nd)g.push('sin n.º de departamentos');if(!r.sede)g.push('sin sede/fecha');if(live&&r.c&&!r.cm&&!r.cat)g.push('Cundinamarca sin marca');return g}
+const ok=(r,sk='')=>(sk.includes('sp')||!F.sp||r.sp==F.sp)&&(sk.includes('ev')||!F.ev||r.ev==F.ev)&&(sk.includes('gn')||!F.g||r.g==F.g)&&(sk.includes('k')||F.k==null||r.k==F.k)&&(!F.q||(r.pr+' '+r.sp+' '+r.ev).toLowerCase().includes(F.q))&&(!F.gap||gaps(r).length>0);
+const num=s=>{s=String(s||'').replace(/[^\d,.]/g,'');if(s.includes(',')&&!s.includes('.'))s=s.replace(',','.');else s=s.replace(/,/g,'');const v=parseFloat(s);return isNaN(v)?null:v};
+const stk=(a,mx)=>'<div class="sk">'+a.map((v,i)=>'<i class="'+MC[i]+'" style="width:'+(mx?v/mx*100:0)+'%" title="'+MN[i]+': '+v+'"></i>').join('')+'</div>';
+const A=(a,v,x='')=>'data-a="'+a+'" data-v="'+esc(v)+'" tabindex="0" '+x;
+function render(){
+ const R=rows.filter(r=>ok(r)),E0=evs(R),Ed=E0.filter(e=>!F.d||e.d==F.d),E=Ed.filter(e=>F.m===''||e.t==F.m);
+ const show=(F.d||F.m!=='')?uniq(E.map(e=>e.r)):R;
+ /* filtros */
+ const opt=(a,l,vals,v)=>'<select data-s="'+a+'" aria-label="'+l+'"><option value="">'+l+': todos</option>'+vals.map(x=>'<option'+(x==v?' selected':'')+' value="'+esc(x)+'">'+esc(x)+'</option>').join('')+'</select>';
+ $('#sel').innerHTML=opt('sp','Deporte',uniq(rows.filter(r=>ok(r,'sp k')).map(r=>r.sp)),F.sp)+opt('ev','Evento',uniq(rows.filter(r=>ok(r,'ev k')).map(r=>r.ev)),F.ev)+opt('g','Rama',uniq(rows.filter(r=>ok(r,'gn k')).map(r=>r.g)),F.g)+opt('d','Departamento',uniq(evs(rows.filter(r=>ok(r,'k'))).map(e=>e.d)).sort(),F.d)+
+  MN.map((n,i)=>'<button '+A('m',i,'class="'+(F.m===i?'on':'')+'"')+'>'+MI[i]+' '+n+'</button>').join('')+'<button '+A('gap','1','class="'+(F.gap?'on':'')+'"')+'>⚠ Solo con vacíos</button><button data-a="clear">Limpiar</button>';
+ const ch=[];if(F.sp)ch.push(['sp',F.sp]);if(F.ev)ch.push(['ev','Evento: '+F.ev.slice(0,40)]);if(F.g)ch.push(['g',F.g]);if(F.d)ch.push(['d',F.d]);if(F.m!=='')ch.push(['m',MN[F.m]]);if(F.k!=null)ch.push(['k','Prueba: '+(rows[F.k]||{}).pr]);if(F.gap)ch.push(['gap','Con vacíos']);
+ $('#chips').innerHTML=ch.length?ch.map(c=>'<span class="chip" '+A('x',c[0])+'>'+esc(c[1])+' ✕</span>').join(''):'<span style="color:var(--m)">Haz clic en cualquier tarjeta, barra, fila o filtro: todo se actualiza.</span>';
+ /* tarjetas */
+ const dm={};E0.filter(e=>F.m===''||e.t==F.m).forEach(e=>(dm[e.d]=dm[e.d]||[0,0,0])[e.t]++);
+ const lead=Object.entries(dm).sort((a,b)=>b[1][0]-a[1][0]||b[1][1]-a[1][1]||b[1][2]-a[1][2]||b[1][0]+b[1][1]+b[1][2]-a[1][0]-a[1][1]-a[1][2])[0];
+ const cnt=t=>Ed.filter(e=>e.t==t).length,nGap=R.filter(r=>gaps(r).length).length,nC=R.filter(r=>r.c).length;
+ const cards=[['pr','Pruebas',R.length,'de '+rows.length+' en total','clear','',emo(F.sp)],['cund','Con Cundinamarca',nC,'pruebas con participación','d','Cundinamarca','💙'],['oro','Oros',cnt(0),'medallas de oro','m',0,'🥇'],['plata','Platas',cnt(1),'medallas de plata','m',1,'🥈'],['bronce','Bronces',cnt(2),'medallas de bronce','m',2,'🥉'],['tot','Total medallas',E.length,F.d?F.d:'todos los departamentos','m','',' 🏆'],['lider','Líder en oros',lead?lead[0]:'—',lead?lead[1][0]+' oros · '+lead[1][1]+' platas · '+lead[1][2]+' bronces':'sin datos','d',lead?lead[0]:'','👑'],['gap','Pruebas con vacíos',nGap,'clic para verlas','gap','1','⚠️']];
+ $('#cards').innerHTML=cards.map(c=>{const on=(c[4]=='d'&&F.d&&F.d==c[5])||(c[4]=='m'&&F.m===c[5]&&c[5]!=='')||(c[4]=='gap'&&F.gap);
+  return '<div class="card'+(on?' on':'')+'" '+A(c[4],c[5],'style="--e:\''+c[6]+'\';'+(IMG[c[0]]?'--img:url('+IMG[c[0]]+')':'')+'"')+'><small>'+c[1]+'</small><b style="font-size:'+fs(c[2])+'px">'+esc(c[2])+'</b><span>'+esc(c[3])+'</span></div>'}).join('');
+ /* departamentos */
+ const dl=Object.entries(dm).sort((a,b)=>b[1][0]-a[1][0]||b[1][1]-a[1][1]||b[1][2]-a[1][2]),mx=Math.max(1,...dl.map(x=>x[1][0]+x[1][1]+x[1][2]));
+ $('#dep').innerHTML=dl.map(([d,v])=>'<div class="row'+(F.d==d?' on':'')+'" '+A('d',d)+'><em>'+esc(d)+'</em>'+stk(v,mx)+'<span class="n">🥇'+v[0]+' 🥈'+v[1]+' 🥉'+v[2]+'</span></div>').join('')||'<p>Sin medallas con estos filtros.</p>';
+ /* agrupado */
+ $('#gb').innerHTML=[['sp','Deporte'],['ev','Evento'],['k','Prueba']].map(x=>'<button '+A('gb',x[0],'class="'+(GB==x[0]?'on':'')+'"')+'>'+x[1]+'</button>').join('');
+ const gm={},kf=GB=='sp'?e=>e.r.sp:GB=='ev'?e=>e.r.ev:e=>e.r.k;E.forEach(e=>(gm[kf(e)]=gm[kf(e)]||[0,0,0])[e.t]++);
+ const gl=Object.entries(gm).sort((a,b)=>(b[1][0]*100+b[1][1]*10+b[1][2])-(a[1][0]*100+a[1][1]*10+a[1][2])),gx=Math.max(1,...gl.map(x=>x[1][0]+x[1][1]+x[1][2]));
+ const act=GB=='k'?'k':GB;
+ $('#grp').innerHTML=(F.d?'<p class="n" style="text-align:left">Medallas de <b>'+esc(F.d)+'</b></p>':'')+gl.map(([k,v])=>{const lb=GB=='k'?rows[k].pr+' · '+rows[k].sp:k;return '<div class="row'+(String(F[act])==String(k)?' on':'')+'" '+A(act,k)+'><em title="'+esc(lb)+'">'+esc(lb)+'</em>'+stk(v,gx)+'<span class="n">'+(v[0]+v[1]+v[2])+'</span></div>'}).join('')||'<p>Sin medallas con estos filtros.</p>';
+ /* detalle */
+ const r=F.k!=null?rows[F.k]:(show.length==1?show[0]:null);
+ if(!r)$('#det').innerHTML='<p style="color:var(--m)">Haz clic en una prueba de la tabla o de las barras para ver sus estadísticas. Hay <b>'+show.length+'</b> pruebas con los filtros actuales.</p>';
+ else{const og=num(r.pm[0]),cm=num(r.cm);const dif=og!=null&&cm!=null?Math.abs(og-cm):null;
+  $('#det').innerHTML='<dl><dt>Deporte</dt><dd class="lk" '+A('sp',r.sp)+'>'+esc(r.sp)+'</dd><dt>Evento</dt><dd class="lk" '+A('ev',r.ev)+'>'+esc(r.ev||'sin dato')+'</dd><dt>Prueba</dt><dd><b>'+esc(r.pr)+'</b> · '+r.g+'</dd><dt>Sede y fecha</dt><dd>'+esc(r.sede||'sin dato')+'</dd><dt>Departamentos</dt><dd>'+(r.nd||'<span class="bad">sin dato</span>')+'</dd>'+
+  r.pod.map((d,i)=>'<dt>'+MI[i]+' '+MN[i]+'</dt><dd>'+(d?'<span class="lk" '+A('d',d)+'>'+esc(d)+'</span>':'<span class="bad">sin dato</span>')+(r.pa[i]?' · '+esc(r.pa[i]):'')+(r.pm[i]?' · <b>'+esc(r.pm[i])+'</b>':'')+'</dd>').join('')+
+  '<dt>Cundinamarca</dt><dd>'+(r.c?'Participó'+(r.cat?' · '+esc(r.cat):'')+(r.cm?' · marca <b>'+esc(r.cm)+'</b>':''):'Sin participación registrada')+'</dd>'+(dif!=null?'<dt>Brecha vs oro</dt><dd><b>'+dif.toFixed(2)+'</b> ('+(dif/og*100).toFixed(1)+'%)</dd>':'')+'<dt>Vacíos</dt><dd>'+(gaps(r).map(g=>'<span class="tag">'+g+'</span>').join('')||'<span class="ok">Completa</span>')+'</dd></dl>'}
+ /* vacíos */
+ const gg={};R.forEach(r=>{const g=gg[r.sp]=gg[r.sp]||{ev:r.ev,n:0,a:0,b:0,c:0,d:0,e:0};g.n++;const s=gaps(r);if(s.some(x=>/sin resultados|incompleto/.test(x)))g.a++;if(s.includes('sin marcas'))g.b++;if(s.includes('sin n.º de departamentos'))g.c++;if(s.includes('sin sede/fecha'))g.d++;if(s.includes('Cundinamarca sin marca'))g.e++});
+ const z=v=>'<td class="'+(v?'bad':'ok')+'">'+(v||'✓')+'</td>';
+ $('#gap').innerHTML='<table><tr><th>Deporte / evento</th><th>Pruebas</th><th>Podio incompleto</th><th>Sin marcas</th><th>Sin n.º deptos</th><th>Sin sede</th>'+(live?'<th>Cund. sin marca</th>':'')+'</tr>'+Object.entries(gg).map(([s,g])=>'<tr '+A('gp',s,'class="'+(F.sp==s&&F.gap?'on':'')+'"')+'><td><b>'+esc(s)+'</b><br><small>'+esc(g.ev)+'</small></td><td>'+g.n+'</td>'+z(g.a)+z(g.b)+z(g.c)+z(g.d)+(live?z(g.e):'')+'</tr>').join('')+'</table>';
+ /* tabla */
+ $('#tbl').innerHTML='<table><tr><th>Deporte</th><th>Prueba</th><th>Rama</th><th>🥇 Oro</th><th>🥈 Plata</th><th>🥉 Bronce</th><th>Cundinamarca</th><th>Vacíos</th></tr>'+show.map(r=>'<tr '+A('k',r.k,'class="'+(F.k==r.k?'on':'')+'"')+'><td><span class="lk" '+A('sp',r.sp)+'>'+esc(r.sp)+'</span></td><td>'+esc(r.pr)+'</td><td>'+r.g+'</td>'+r.pod.map(d=>'<td>'+(d?'<span class="lk" '+A('d',d)+'>'+esc(d)+'</span>':'—')+'</td>').join('')+'<td>'+(r.c?'✔ '+esc(r.cm||r.cat||''):'—')+'</td><td>'+gaps(r).map(g=>'<span class="tag">'+g+'</span>').join('')+'</td></tr>').join('')+'</table>';
+}
+function act(a,v,e){
+ const t=(k,x)=>F[k]=F[k]===x?'':x;
+ if(a=='reload')return load();
+ if(a=='clear')return(reset(),$('#q').value='',render());
+ if(a=='gb')GB=v;
+ else if(a=='x'){if(v=='m')F.m='';else if(v=='k')F.k=null;else if(v=='gap')F.gap=false;else F[v]=''}
+ else if(a=='m')F.m=F.m===+v||v===''?'':+v;
+ else if(a=='gap')F.gap=!F.gap;
+ else if(a=='gp'){F.sp=F.sp==v&&F.gap?'':v;F.gap=!!F.sp;F.ev='';F.k=null}
+ else if(a=='k'){const n=+v;F.k=F.k===n?null:n;if(F.k!=null){F.sp='';F.ev=''}}
+ else if(a=='sp'){t('sp',v);F.ev='';F.k=null}
+ else if(a=='ev'){t('ev',v);F.k=null;if(F.ev&&F.sp&&!rows.some(r=>r.sp==F.sp&&r.ev==F.ev))F.sp=''}
+ else if(a=='d')t('d',v);
+ e&&e.stopPropagation();render();
+}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(el)act(el.dataset.a,el.dataset.v,e)});
+document.addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.dataset&&e.target.dataset.a){e.preventDefault();act(e.target.dataset.a,e.target.dataset.v,e)}});
+document.addEventListener('change',e=>{const k=e.target.dataset.s;if(!k)return;F[k]=e.target.value;if(k=='sp')F.ev='';F.k=null;render()});
+$('#q').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();render()});
+load();
+</script></body></html>
